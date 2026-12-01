@@ -1,0 +1,11 @@
+# setup.js rewrites this file when you pick a project (Lab 0).
+.vercel/
+.env*
+node_modules/
+docs/
+*.docx
+*.pdf
+PROMPTS.md
+PROJECT.md
+setup.js
+projects/
